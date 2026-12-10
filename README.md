@@ -14,7 +14,7 @@ Ce projet consiste à développer une application web de quiz interactif réalis
 ## 3. Lien vers la page GitHub Pages (rendu final)
 [Accéder au Quiz en ligne](https://masmoudiemna54-lab.github.io/Emna-Masmoudi-Quiz-HTML-CSS-et-JavaScript/)
 
-Lien direct : `https://masmoudiemna54-lab.github.io/Emna-Masmoudi-Quiz-HTML-CSS-et-JavaScript/`
+Lien direct :https://masmoudiemna54-lab.github.io/Emna-Masmoudi-Quiz-HTML-CSS-et-JavaScript/
 
 ## 4. Nouveautés explorées
 - Manipulation dynamique du DOM en JavaScript et gestion avancée des événements utilisateurs.
